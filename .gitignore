@@ -1,0 +1,30 @@
+# Make fun competition entry gitignore
+# Logs
+*.log
+*.out
+
+# Output files
+/output/entry.txt
+/entry.txt
+
+# Temp files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+venv/
+env/
+
+# Competition
+.transcripts.tar.gz

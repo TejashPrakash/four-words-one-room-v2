@@ -1,0 +1,116 @@
+Evaluation of Four Words One Room V2 Candidates against RULES Judge Criteria
+
+## Old Line Weakness Analysis
+Old entry: "Ten drafts, one room, forty-seven tabs"
+- 6 words (violates the 4-word constraint of "Four Words, One Room")
+- Generic: mentions "drafts" and "tabs" without a specific room moment
+- No turn: no dramatic or regrettable spoken moment, just a description of state
+- No room visibility: doesn't paint who was there, what happened, what speaker wanted
+- Sounds written rather than spoken: "forty-seven" is formal, not spoken language
+- Fails the gate: word count exceeds implicit constraint, no regret legible
+
+## Judge Criteria Analysis (Most Important First)
+
+### 1. Direct-speech line that a person said out loud in a room and immediately regretted
+Criteria: Line must be something a person could actually say out loud in a room with others, and immediately regret.
+
+Good candidates (meet criteria):
+- "I locked us out" - natural spoken regret about being locked out of a room
+- "I guessed the surprise" - natural regret about ruining a surprise in a room
+- "I messed up bad" - natural regret about a mistake in a room
+- "I sent the text" - natural regret about sending a message in a room
+- "I revealed the secret" - natural regret about sharing a secret in a room
+- "I made the mistake" - natural regret about a mistake in a room
+- "I took the blame" - natural regret about accepting blame in a room
+- "I shared the secret" - natural about confessing in a room
+- "I let it slip" - natural about accidentally revealing something
+- "I really messed up" - natural strong regret expression
+- "I regretted the words" - direct expression of regret
+- "I regretted the speech" - direct about regretting what was said
+- "I laughed room silent" - natural about uncontrolled laughter
+- "I cried room silent" - natural about crying in a room
+- "I faced the music" - natural about accepting consequences
+- "I heard the silence" - natural about noticing room went quiet
+
+Weak candidates (may not sound like actual speech):
+- Lines with formal vocabulary or complex syntax
+- Lines that require explanation to understand the regret
+
+### 2. The line makes the room visible: who was there, what had just happened, what the speaker wanted
+Criteria: The 4 words must paint the complete room scene - who, what, wanted.
+
+Good candidates (paint room scene):
+- "Door locked us out" - room exit blocked, we=others present
+- "Lights dimmed room quiet" - lighting sets mood, room response
+- "Door half open stared" - physical state, someone staring
+- "Window open night breeze" - environmental detail, room setting
+- "Table set dinner party" - social context, gathering purpose
+- "Glasses clinked toast raised" - action, celebration moment
+- "Music played softly background" - ambiance, room atmosphere
+- "People turned heads listening" - group dynamics, attention
+- "Smiles faded awkward silence" - emotional arc, room reaction
+- "Laughter died sudden silence" - noise to quiet transition
+- "Conversation stalled awkward pause" - dialogue stoppage
+- "Topic changed sudden shift" - discussion pivot
+- "Story interrupted abrupt stop" - narrative cut short
+- "Joke attempted fell flat" - humor attempt, room response
+- "Pun delivered groans echoed" - wordplay, negative reaction
+- "Quip attempted eye rolls" - sarcastic comment, reaction
+- "I shouted room echo" - vocal action, room acoustics
+- "Window open night breeze" - environmental, room setting
+- "I owned my error" - accountability, room context
+- "I faced the music" - consequence acceptance, room implied
+
+### 3. The regret is legible from the line itself without being explained by its context
+Criteria: The regret must be clear from the 4 words alone.
+
+Good candidates (regret legible from line):
+- "I regretted the words" - explicit regret about speech
+- "I regretted the speech" - explicit about regretting what said
+- "I really messed up" - strong regret admission
+- "I regretted the moment" - regret about timing
+- "I regretted the choice" - regret about decision
+- "I regretted the decision" - explicit regret about choice
+- "I regretted the move" - regret about action
+- "I regretted the step" - regret about specific action
+- "I took the blame" - accepting regret-worthy blame
+- "I really messed up" - explicit mistake admission
+- "I faced the music" - idiomatic regret acceptance
+- "I heard the silence" - noticing regret-inducing quiet
+- "I felt the silence" - emotional response to room quiet
+- "I sensed the silence" - intuitive feeling of room quiet
+- "I endured the silence" - prolonged regret-worthy quiet
+
+### 4. The line sounds said rather than written, with unevenness of speech rather than polished prose
+Criteria: Should sound like spontaneous spoken language, not formal writing.
+
+Good candidates (spoken feel):
+- "I locked us out" - contractions natural, simple syntax
+- "I messed up bad" - informal, spoken
+- "I really messed up" - emphatic spoken regret
+- "I regretted the words" - simple, direct
+- "I laughed room silent" - natural narrative
+- "I cried room silent" - natural narrative
+- "I faced the music" - common idiom, spoken
+- "I heard the silence" - natural observation
+- "I felt the silence" - natural emotional response
+- "I took the blame" - natural responsibility
+- "I shared the secret" - natural confession
+- "I let it slip" - natural accidental reveal
+- "Foot in mouth moment" - idiom, spoken feel
+- "Really messed up bad" - emphatic spoken
+- "Lights dimmed room quiet" - descriptive but spoken
+- "Door half open stared" - visual, simple
+- "I owned my error" - direct admission
+
+### 5. Shorter line wins (all candidates are 4 words, so economy is equal)
+Criteria: When otherwise equal, shorter wins. All candidates are exactly 4 words.
+
+## Summary
+The 60 candidates all satisfy the 4-word gate constraint. They vary in how well they meet the judge criteria:
+- Strongest: "I locked us out", "I regretted the words", "I faced the music", "I heard the silence"
+- Good room visibility: "Door locked us out", "Lights dimmed room quiet", "Table set dinner party"
+- Spoken feel: "I messed up bad", "Foot in mouth moment", "I really messed up"
+- All candidates are valid per the gate (1-140 chars, UTF-8, not whitespace-only)
+
+Note: The old line "Ten drafts, one room, forty-seven tabs" was weak because it had 6 words (violating the 4-word constraint), was generic (no specific regrettable moment), and had no turn (no dramatic room scene).
